@@ -1,0 +1,26 @@
+public class Livro {
+    String titulo;
+    int numeroPaginas;
+    int anoPublicacao;
+    double preco;
+    
+    void cadastrar() {
+        System.out.println("Cadastrando no banco de dados...");
+    }
+    
+    double calcFrete(String cep) {
+        System.out.println("Calculando frete para o CEP " + cep);
+        return 12.50; // valor fixo só como exemplo
+    }
+    
+    void vender() {
+        System.out.printf("Vendendo livro por R$ %.2f\n", preco);
+    }
+    
+    String trocar() {
+        return "Livro trocado!";
+    }
+}
+
+
+
